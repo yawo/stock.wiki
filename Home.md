@@ -9,10 +9,10 @@ Welcome to the stock wiki!
 
 ## How to run the application ?
 * in a console run the the following command:
+
     mvn spring-boot:run -DskipTests
 
-* after application startup, 
-    navigate in a browser to http://localhost:8080
+* after application startup, navigate in a browser to http://localhost:8080
   The default login/password is : user/stock. (this can be change in application.properties file)
 
 ## Spring Components of the Architecture ?

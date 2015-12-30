@@ -8,11 +8,12 @@ Welcome to the stock wiki!
 * a simple editor for simple tasks (e.g notepad++) and a good command prompt (e.g. cmder or console2)
 
 ## How to run the application ?
-in a console run the the following command:
+* in a console run the the following command:
     mvn spring-boot:run -DskipTests
-after application startup, 
+
+* after application startup, 
     navigate in a browser to http://localhost:8080
-Default login/password is : user/stock. (this can be change in application.properties file)
+  The default login/password is : user/stock. (this can be change in application.properties file)
 
 ## Spring Components of the Architecture ?
 Spring initializer was used to build the components of this application:
